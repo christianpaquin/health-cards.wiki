@@ -24,7 +24,7 @@ If you don't recognize the key, are they tricking verifiers into thinking you ar
 
 ### I’m changing my keys, will my previously issued health cards still be valid?
 
-Retired private keys should be deleted, the corresponding public keys should stay in the issuer published key set to allow verifiers to validate health cards issued using them.
+Expired private keys should be deleted, the corresponding public keys should stay in the issuer published key set to allow verifiers to validate health cards issued using them. Revoked private keys (compromised, issued in error, etc.) should be deleted and removed from the published key set.
 
 ## User
 
