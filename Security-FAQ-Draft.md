@@ -5,7 +5,8 @@
 ### Can someone steal my keys?
 
 The issuer private keys must be generated, stored, and protected with great care, same as with PKI keys. The OWASP key management [cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html) provide guidance on these items. To lower the risk of a key compromise, it is recommended to rotate issuance keys every year.
-Can someone pretend to be me?
+
+### Can someone pretend to be me?
 
 Health cards are digitally signed, using strong, state-of-the-art cryptographic algorithms. Health card forgery is only possible if someone
  1. gains access to the issuer private key(s), 
